@@ -1,0 +1,31 @@
+/* dark /light themes */
+.light{
+
+}
+.dark{
+
+}
+
+.students-list{
+    width:100%;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    background-color: var(--student-card-bgcolor);
+}
+
+.student-card{
+    height:250px;
+    width:250px;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    gap:10px;
+    border:var(--student-card-border);
+    color:var(--student-textcolor)
+}
+
+.student-name{
+    font-size:18px;
+}

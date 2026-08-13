@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    min-height: 100%;
+}
+
+/* ---------- THEME ---------- */
+
+.light {
+    --bg-color: white;
+    --text-color: black;
+    --border-color: black;
+    --input-bg: white;
+    --input-text: black;
+    --nav-bgcolor:black;
+    --nav-border:5px solid white;
+    --nav-profile-bgcolor:white;
+    --student-card-bgcolor:white;
+    --student-textcolor:black;
+    --student-card-border:4px solid black;
+}
+
+.dark {
+    --bg-color: black;
+    --text-color: white;
+    --border-color: white;
+    --input-bg: #333;
+    --input-text: white;
+    --nav-bgcolor:white;
+    --nav-border:5px solid black;
+        --student-card-bgcolor:black;
+    --student-textcolor:white;
+    --student-card-border:4px solid white;
+}
+
+/* ---------- MAIN ---------- */
+
+.main {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* ---------- TITLE ---------- */
+
+.form-title h1 {
+    color: var(--text-color);
+}
+
+/* ---------- FORM ---------- */
+
+.register-form {
+    width: 500px;
+    padding: 30px;
+
+    border: 2px solid var(--border-color);
+}
+
+.register-form > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+/* ---------- INPUTS ---------- */
+
+.in-name,
+.in-email,
+.degree select {
+    width: 300px;
+    height: 50px;
+    padding: 10px;
+    font-size: 18px;
+
+    background: var(--input-bg);
+    color: var(--input-text);
+    border: 1px solid var(--border-color);
+}
+
+/* ---------- GENDER ---------- */
+
+.gender {
+    display: flex;
+    gap: 10px;
+}
+
+.gender label,
+.in-checkbox label {
+    font-size: 18px;
+}
+
+/* ---------- HOBBIES ---------- */
+
+.in-checkbox {
+    display: flex;
+    gap: 10px;
+}
+
+/* ---------- BUTTON ---------- */
+
+.register-btn {
+    width: 100px;
+    height: 50px;
+
+    font-size: 20px;
+
+    background: var(--text-color);
+    color: var(--bg-color);
+
+    border: none;
+    cursor: pointer;
+}
+
+
+/* Nav Bar */
+.nav{
+    height:100px;
+    width:100%;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    background-color:var(--nav-bgcolor);
+    border:var(--nav-border)
+}
+
+.nav-1{
+    display:flex;
+    gap:20px;
+}
+.nav-1 button{
+    height:40px;
+    width:90px;
+}
+
+.nav-2 button{
+    height:40px;
+    width:90px;
+}
+
+
+.nav-2{
+    display:flex;
+    gap:20px;
+}
+
+/* profile icon */
+
+.profile-btn{
+     width: 45px;
+    height: 45px;
+    padding: 0;
+    border: none;
+    background:var(--nav-profile-bgcolor);
+    cursor: pointer;
+}
+.profile-icon {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+
+/* ---------- LOGIN ---------- */
+
+.login-page {
+    min-height: calc(100vh - 100px);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+.login-title {
+    margin-bottom: 25px;
+    color: var(--text-color);
+}
+
+.login-form {
+    width: 400px;
+    height:300px;
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+
+    border: 2px solid var(--border-color);
+    background: var(--bg-color);
+}
+
+.login-input {
+    width: 300px;
+    height: 50px;
+
+    padding: 10px;
+    font-size: 18px;
+
+    background: var(--input-bg);
+    color: var(--input-text);
+
+    border: 1px solid var(--border-color);
+}
+
+.login-input::placeholder {
+    color: var(--input-text);
+    opacity: 0.6;
+}
+
+.login-btn {
+    width: 100px;
+    height: 50px;
+
+    font-size: 18px;
+
+    background: var(--text-color);
+    color: var(--bg-color);
+
+    border: none;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    opacity: 0.8;
+}

@@ -6,6 +6,7 @@ import { useContext } from 'react'
 import { ThemeContext } from './context/ThemeContext.jsx'
 import StudentList from './components/StudentList.jsx'
 import Login from './components/Login.jsx'
+import ProtectedRoute from './components/ProtectedRoute.jsx'
 function App() {
   const { theme } = useContext(ThemeContext)
   return (
@@ -14,7 +15,7 @@ function App() {
         <Navbar />
         <Routes>
           <Route path="/" element={<Register />} />
-          <Route path="/students" element={<StudentList />} />
+          <Route path="/students" element={<ProtectedRoute><StudentList /></ProtectedRoute>} />
           <Route path="/login" element={<Login />} />
         </Routes>
       </div>

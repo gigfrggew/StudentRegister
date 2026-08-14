@@ -1,8 +1,11 @@
 import React, { useState } from "react";
 import axios from "axios";
+import { useContext } from "react";
+import { AuthContext } from "../context/AuthContext.jsx";
 import "../App.css";
 
 function Login() {
+    const {setIsLoggedIn}=useContext(AuthContext)
     const [email, setEmail] = useState("");
     const [password, setPassword] = useState("");
 
@@ -22,6 +25,9 @@ function Login() {
                     password
                 }
             );
+
+            localStorage.setItem("token",response.data.token)
+            setIsLoggedIn(true)
 
             console.log(response.data);
 
